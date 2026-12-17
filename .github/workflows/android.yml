@@ -1,8 +1,8 @@
 
 name: Build KTOOL APK
-
+yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --licenses
 on:
-  workflow_dispatch:
+  workflow_dispatch:yes | sdkmanager --licenses
   push:
     branches: [main]
 
